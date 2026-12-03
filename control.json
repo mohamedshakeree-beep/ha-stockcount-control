@@ -1,21 +1,19 @@
 {
   "users": [
     {
-      "machine": "0FC3-2E1F-F465-EACC",
-      "name": "Mohamed",
-      "role": "full",
-      "expires": ""
-    },
-    {
       "machine": "E0C5-D6C0-4E14-2B18",
       "name": "Mohamed Shaker Work",
       "role": "full",
       "expires": "2026-12-01"
+    },
+    {
+      "machine": "0FC3-2E1F-F465-EACC",
+      "name": "Mohamed",
+      "role": "full",
+      "expires": ""
     }
   ],
-  "blocked": [
-    "0FC3-2E1F-F465-EACC"
-  ],
+  "blocked": [],
   "message": "",
   "offline_grace_days": 14
 }
