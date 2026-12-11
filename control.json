@@ -13,9 +13,7 @@
       "expires": ""
     }
   ],
-  "blocked": [
-    "0FC3-2E1F-F465-EACC"
-  ],
+  "blocked": [],
   "message": "",
   "offline_grace_days": 14,
   "revoked": [
