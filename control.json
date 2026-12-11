@@ -16,5 +16,7 @@
   "blocked": [],
   "message": "",
   "offline_grace_days": 14,
-  "revoked": []
+  "revoked": [
+    "82b7de18ac"
+  ]
 }
